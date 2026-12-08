@@ -21,8 +21,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": "Initial user link pointed at GitHub root; canonical E2 repo located through official documentation"
+      "pinned_commit": "7e4049ce4fb74cbaf9a6de18a074f6584ec8f995",
+      "notes": "Initial user link pointed at GitHub root; canonical E2 repo located through official documentation",
+      "revision_url": "https://github.com/EmbedEarth/e2/commit/7e4049ce4fb74cbaf9a6de18a074f6584ec8f995",
+      "submodule_path": "originals/e2",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "OPEN3D",
@@ -37,8 +40,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "f17dab79e72d47fa2e6286a33d1a1eb3b8ac6622",
+      "notes": null,
+      "revision_url": "https://github.com/x4dqn/Open3Dmap/commit/f17dab79e72d47fa2e6286a33d1a1eb3b8ac6622",
+      "submodule_path": "originals/open3d",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "SPHR",
@@ -53,8 +59,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "4be59a5b6abbde9cd66a60120b3cd1d3631ef25c",
+      "notes": null,
+      "revision_url": "https://github.com/lukehollis/sphr/commit/4be59a5b6abbde9cd66a60120b3cd1d3631ef25c",
+      "submodule_path": "originals/sphr",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "PSV",
@@ -69,8 +78,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "927065366beec895ba800b5c407984b84c4e6948",
+      "notes": null,
+      "revision_url": "https://github.com/mistic100/Photo-Sphere-Viewer/commit/927065366beec895ba800b5c407984b84c4e6948",
+      "submodule_path": "originals/psv",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "LIBRETOURS",
@@ -85,8 +97,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "23f0012cda4366546de1d104a69512b683a38e88",
+      "notes": null,
+      "revision_url": "https://github.com/wishmerhill/libretours-360/commit/23f0012cda4366546de1d104a69512b683a38e88",
+      "submodule_path": "originals/libretours",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "PANNELLUM",
@@ -101,8 +116,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "818b698d2b60d9cd534a9395ea838d4d33ccb06d",
+      "notes": null,
+      "revision_url": "https://github.com/mpetroff/pannellum/commit/818b698d2b60d9cd534a9395ea838d4d33ccb06d",
+      "submodule_path": "originals/pannellum",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "CESIUM",
@@ -117,8 +135,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "fb2ea23765278f4db142395deb48992978e86972",
+      "notes": null,
+      "revision_url": "https://github.com/CesiumGS/cesium/commit/fb2ea23765278f4db142395deb48992978e86972",
+      "submodule_path": "originals/cesium",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "TERRIA",
@@ -133,8 +154,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "c0f9b1ec74bb49370a946809779c7afb22211b89",
+      "notes": null,
+      "revision_url": "https://github.com/terriajs/terriajs/commit/c0f9b1ec74bb49370a946809779c7afb22211b89",
+      "submodule_path": "originals/terria",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "GEOLIBRE",
@@ -149,8 +173,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "805787a4cc52b627256b0490d305ef4d5eaec88a",
+      "notes": null,
+      "revision_url": "https://github.com/opengeos/GeoLibre/commit/805787a4cc52b627256b0490d305ef4d5eaec88a",
+      "submodule_path": "originals/geolibre",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "GEE",
@@ -165,8 +192,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "893f6b470673e2bad4cacdd8eec5ad1f179b6249",
+      "notes": null,
+      "revision_url": "https://github.com/google/earthenterprise/commit/893f6b470673e2bad4cacdd8eec5ad1f179b6249",
+      "submodule_path": "originals/gee",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "MAPLIBRE",
@@ -181,8 +211,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": "Repeated in first submission"
+      "pinned_commit": "7500ad5ace3f9661d44df79ffb9af5d9b3320c37",
+      "notes": "Repeated in first submission",
+      "revision_url": "https://github.com/maplibre/maplibre-gl-js/commit/7500ad5ace3f9661d44df79ffb9af5d9b3320c37",
+      "submodule_path": "originals/maplibre",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "DUALMAPS",
@@ -213,8 +246,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "af2ddb62c38c0f464f83a9c55878da0d153af08f",
+      "notes": null,
+      "revision_url": "https://github.com/mapchannels/mcx-dualfreemaps/commit/af2ddb62c38c0f464f83a9c55878da0d153af08f",
+      "submodule_path": "originals/mcx",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "GDAL",
@@ -229,8 +265,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "ee6a9aca92e501cda7b59483e6b79fde163a06d4",
+      "notes": null,
+      "revision_url": "https://github.com/OSGeo/gdal/commit/ee6a9aca92e501cda7b59483e6b79fde163a06d4",
+      "submodule_path": "originals/gdal",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "RASTERIO",
@@ -245,8 +284,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "2f0b8e2400358f12132d0674000a6d216a292bfd",
+      "notes": null,
+      "revision_url": "https://github.com/rasterio/rasterio/commit/2f0b8e2400358f12132d0674000a6d216a292bfd",
+      "submodule_path": "originals/rasterio",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "GEORASTERIZE",
@@ -261,8 +303,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "b77c2f833c22fcaaed4d5f9fd5d84e2e40f0e429",
+      "notes": null,
+      "revision_url": "https://github.com/msalib/geo-rasterize/commit/b77c2f833c22fcaaed4d5f9fd5d84e2e40f0e429",
+      "submodule_path": "originals/georasterize",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "MAPNIK",
@@ -277,8 +322,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "23e1cfb79abc09133d65f9f034c89bbb057849c2",
+      "notes": null,
+      "revision_url": "https://github.com/mapnik/mapnik/commit/23e1cfb79abc09133d65f9f034c89bbb057849c2",
+      "submodule_path": "originals/mapnik",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "TOPO",
@@ -293,8 +341,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": "Repeated in third submission"
+      "pinned_commit": "81c3a9a57d29e4fe637968426dd5fb9864aa236f",
+      "notes": "Repeated in third submission",
+      "revision_url": "https://github.com/ramSeraph/topo_map_processor/commit/81c3a9a57d29e4fe637968426dd5fb9864aa236f",
+      "submodule_path": "originals/topo",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "OPTIMIZE",
@@ -309,8 +360,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": "Repeated in second submission"
+      "pinned_commit": "a305053bcf7fae5de5cd4a217a61d75d0e42b7af",
+      "notes": "Repeated in second submission",
+      "revision_url": "https://github.com/esri/optimizerasters/commit/a305053bcf7fae5de5cd4a217a61d75d0e42b7af",
+      "submodule_path": "originals/optimize",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "ARCGIS",
@@ -325,8 +379,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "fc183c89c7f442742d9c0a1ff5ea7611bf150808",
+      "notes": null,
+      "revision_url": "https://github.com/Esri/arcgis-python-api/commit/fc183c89c7f442742d9c0a1ff5ea7611bf150808",
+      "submodule_path": "originals/arcgis",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "RASTERFRAMES",
@@ -341,8 +398,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "cb9654f8c7a72b80e7a957f4eba9cdca601f5db2",
+      "notes": null,
+      "revision_url": "https://github.com/locationtech/rasterframes/commit/cb9654f8c7a72b80e7a957f4eba9cdca601f5db2",
+      "submodule_path": "originals/rasterframes",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "MAPVR",
@@ -357,8 +417,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "eec23fe86215b82f7630c0e983777bcfe6677939",
+      "notes": null,
+      "revision_url": "https://github.com/ZhangGongjie/MapVR/commit/eec23fe86215b82f7630c0e983777bcfe6677939",
+      "submodule_path": "originals/mapvr",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "OPENCVEX",
@@ -373,8 +436,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": "MIT displayed on upstream",
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "f16d73df67d19aa0ab700c4faedff7ba484c48e3",
+      "notes": null,
+      "revision_url": "https://github.com/aimanfazal/opencv-image-processing/commit/f16d73df67d19aa0ab700c4faedff7ba484c48e3",
+      "submodule_path": "originals/opencvex",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "NATURE2026",
@@ -405,8 +471,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": "Original URL had ?ref=itsfoss.com; canonical URL recorded"
+      "pinned_commit": "425180d1af3839938115507c1bf607000497226d",
+      "notes": "Original URL had ?ref=itsfoss.com; canonical URL recorded",
+      "revision_url": "https://github.com/opengeos/RustGIS/commit/425180d1af3839938115507c1bf607000497226d",
+      "submodule_path": "originals/rustgis",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "ARXIV2023",
@@ -437,8 +506,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": "MIT displayed on upstream",
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "7cb39b58a7a9934b236affcc1881805e4d2b29d2",
+      "notes": null,
+      "revision_url": "https://github.com/maxbrundev/Rasterizer/commit/7cb39b58a7a9934b236affcc1881805e4d2b29d2",
+      "submodule_path": "originals/cpuraster",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "POSTGIS",
@@ -453,8 +525,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "9e62247b814407908a21387fa62667f28d86b968",
+      "notes": null,
+      "revision_url": "https://github.com/postgis/postgis/commit/9e62247b814407908a21387fa62667f28d86b968",
+      "submodule_path": "originals/postgis",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "PROJ",
@@ -469,8 +544,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "4f4929049efe67d9f3a3ea3bfed7c243020d1c23",
+      "notes": null,
+      "revision_url": "https://github.com/OSGeo/PROJ/commit/4f4929049efe67d9f3a3ea3bfed7c243020d1c23",
+      "submodule_path": "originals/proj",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "OSM",
@@ -517,8 +595,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "ec3703ee344158d3db35903ac7b12719f1c4e666",
+      "notes": null,
+      "revision_url": "https://github.com/hyperknot/openfreemap/commit/ec3703ee344158d3db35903ac7b12719f1c4e666",
+      "submodule_path": "originals/openfreemap",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "PLANETILER",
@@ -533,8 +614,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "4ab9ae1d5a83271b76b1b3faad8e1fa33c4476e3",
+      "notes": null,
+      "revision_url": "https://github.com/onthegomap/planetiler/commit/4ab9ae1d5a83271b76b1b3faad8e1fa33c4476e3",
+      "submodule_path": "originals/planetiler",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "PMTILES",
@@ -549,8 +633,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "7f60940615abeb7f8ea0a655732b220cfa352c26",
+      "notes": null,
+      "revision_url": "https://github.com/protomaps/PMTiles/commit/7f60940615abeb7f8ea0a655732b220cfa352c26",
+      "submodule_path": "originals/pmtiles",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "MARTIN",
@@ -565,8 +652,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "59021f43408b7f4a31c968c1e68b4451cef4232c",
+      "notes": null,
+      "revision_url": "https://github.com/maplibre/martin/commit/59021f43408b7f4a31c968c1e68b4451cef4232c",
+      "submodule_path": "originals/martin",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "TITILER",
@@ -581,8 +671,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "3cfa1f7b3212df2b416162ee33a79bc968d5bd43",
+      "notes": null,
+      "revision_url": "https://github.com/developmentseed/titiler/commit/3cfa1f7b3212df2b416162ee33a79bc968d5bd43",
+      "submodule_path": "originals/titiler",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "ODM",
@@ -597,8 +690,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "95bc0d8aab78f8ac1bfb324000958f294479a8e6",
+      "notes": null,
+      "revision_url": "https://github.com/OpenDroneMap/ODM/commit/95bc0d8aab78f8ac1bfb324000958f294479a8e6",
+      "submodule_path": "originals/odm",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "OPENSFM",
@@ -613,8 +709,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "80dae3bc38b28c4cf0399fd55e2617d1a7c55ac6",
+      "notes": null,
+      "revision_url": "https://github.com/mapillary/OpenSfM/commit/80dae3bc38b28c4cf0399fd55e2617d1a7c55ac6",
+      "submodule_path": "originals/opensfm",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "COLMAP",
@@ -629,8 +728,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "a7751f6e879a5951f84601b42e9e19e6346ab4fe",
+      "notes": null,
+      "revision_url": "https://github.com/colmap/colmap/commit/a7751f6e879a5951f84601b42e9e19e6346ab4fe",
+      "submodule_path": "originals/colmap",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "POTREE",
@@ -645,8 +747,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "b58a590ed6f1d2d19378f381149539b57f88416f",
+      "notes": null,
+      "revision_url": "https://github.com/potree/potree/commit/b58a590ed6f1d2d19378f381149539b57f88416f",
+      "submodule_path": "originals/potree",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "PDAL",
@@ -661,8 +766,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "7a7f3e3b31fd042e24e8648705346bd4e1ad6416",
+      "notes": null,
+      "revision_url": "https://github.com/PDAL/PDAL/commit/7a7f3e3b31fd042e24e8648705346bd4e1ad6416",
+      "submodule_path": "originals/pdal",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "NERF",
@@ -677,8 +785,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "50e0e3c70c775e89333256213363badbf074f29d",
+      "notes": null,
+      "revision_url": "https://github.com/nerfstudio-project/nerfstudio/commit/50e0e3c70c775e89333256213363badbf074f29d",
+      "submodule_path": "originals/nerf",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "OPENLAYERS",
@@ -693,8 +804,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "beacf07e403fb4b670a7fe249903a7d06601e64b",
+      "notes": null,
+      "revision_url": "https://github.com/openlayers/openlayers/commit/beacf07e403fb4b670a7fe249903a7d06601e64b",
+      "submodule_path": "originals/openlayers",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "DECKGL",
@@ -709,8 +823,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "3360fc87d8f25bb74e11a457e735a1f07ead8792",
+      "notes": null,
+      "revision_url": "https://github.com/visgl/deck.gl/commit/3360fc87d8f25bb74e11a457e735a1f07ead8792",
+      "submodule_path": "originals/deckgl",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "VALHALLA",
@@ -725,8 +842,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "abbd278e78696df3ddb40388db770369ba7d7d19",
+      "notes": null,
+      "revision_url": "https://github.com/valhalla/valhalla/commit/abbd278e78696df3ddb40388db770369ba7d7d19",
+      "submodule_path": "originals/valhalla",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "NOMINATIM",
@@ -741,8 +861,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "ae97141e7e438aecd369be765be81126b520ec7d",
+      "notes": null,
+      "revision_url": "https://github.com/osm-search/Nominatim/commit/ae97141e7e438aecd369be765be81126b520ec7d",
+      "submodule_path": "originals/nominatim",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "SAMGEO",
@@ -757,8 +880,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "b7dd38f55b301fb73dfc57af7072ffa5c763581c",
+      "notes": null,
+      "revision_url": "https://github.com/opengeos/segment-geospatial/commit/b7dd38f55b301fb73dfc57af7072ffa5c763581c",
+      "submodule_path": "originals/samgeo",
+      "revision_checked_at": "2026-12-08"
     },
     {
       "id": "DUCKDB",
@@ -773,8 +899,11 @@
       "status": "candidate",
       "license_status": "review-required",
       "license_hint": null,
-      "pinned_commit": null,
-      "notes": null
+      "pinned_commit": "6a4dac1c154d71e0e6f02f3ac687baf87e808e79",
+      "notes": null,
+      "revision_url": "https://github.com/duckdb/duckdb-spatial/commit/6a4dac1c154d71e0e6f02f3ac687baf87e808e79",
+      "submodule_path": "originals/duckdb",
+      "revision_checked_at": "2026-12-08"
     }
   ]
 }

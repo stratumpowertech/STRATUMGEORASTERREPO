@@ -27,3 +27,7 @@ python3 scripts/validate_registry.py
 python3 scripts/checkout_upstreams.py --help
 ```
 Checkout is opt-in, outside tracked source; review license and security before running upstream code. See governance for required approvals. All implementation priorities are proposals, not claims of integration or accuracy.
+
+## Original upstream source links
+
+See [Original repositories and pinned revisions](catalog/ORIGINAL_REPOSITORIES.md) for all 48 original links, including 43 Git submodules under `originals/`. These references are not license approvals or executed code. Initialize individual modules only after reviewing terms and security. No recursive checkout is required for documentation.

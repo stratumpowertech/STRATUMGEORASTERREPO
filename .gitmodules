@@ -1,0 +1,171 @@
+[submodule "e2"]
+	path = originals/e2
+	url = https://github.com/EmbedEarth/e2.git
+
+[submodule "open3d"]
+	path = originals/open3d
+	url = https://github.com/x4dqn/Open3Dmap.git
+
+[submodule "sphr"]
+	path = originals/sphr
+	url = https://github.com/lukehollis/sphr.git
+
+[submodule "psv"]
+	path = originals/psv
+	url = https://github.com/mistic100/Photo-Sphere-Viewer.git
+
+[submodule "libretours"]
+	path = originals/libretours
+	url = https://github.com/wishmerhill/libretours-360.git
+
+[submodule "pannellum"]
+	path = originals/pannellum
+	url = https://github.com/mpetroff/pannellum.git
+
+[submodule "cesium"]
+	path = originals/cesium
+	url = https://github.com/CesiumGS/cesium.git
+
+[submodule "terria"]
+	path = originals/terria
+	url = https://github.com/terriajs/terriajs.git
+
+[submodule "geolibre"]
+	path = originals/geolibre
+	url = https://github.com/opengeos/GeoLibre.git
+
+[submodule "gee"]
+	path = originals/gee
+	url = https://github.com/google/earthenterprise.git
+
+[submodule "maplibre"]
+	path = originals/maplibre
+	url = https://github.com/maplibre/maplibre-gl-js.git
+
+[submodule "mcx"]
+	path = originals/mcx
+	url = https://github.com/mapchannels/mcx-dualfreemaps.git
+
+[submodule "gdal"]
+	path = originals/gdal
+	url = https://github.com/OSGeo/gdal.git
+
+[submodule "rasterio"]
+	path = originals/rasterio
+	url = https://github.com/rasterio/rasterio.git
+
+[submodule "georasterize"]
+	path = originals/georasterize
+	url = https://github.com/msalib/geo-rasterize.git
+
+[submodule "mapnik"]
+	path = originals/mapnik
+	url = https://github.com/mapnik/mapnik.git
+
+[submodule "topo"]
+	path = originals/topo
+	url = https://github.com/ramSeraph/topo_map_processor.git
+
+[submodule "optimize"]
+	path = originals/optimize
+	url = https://github.com/esri/optimizerasters.git
+
+[submodule "arcgis"]
+	path = originals/arcgis
+	url = https://github.com/Esri/arcgis-python-api.git
+
+[submodule "rasterframes"]
+	path = originals/rasterframes
+	url = https://github.com/locationtech/rasterframes.git
+
+[submodule "mapvr"]
+	path = originals/mapvr
+	url = https://github.com/ZhangGongjie/MapVR.git
+
+[submodule "opencvex"]
+	path = originals/opencvex
+	url = https://github.com/aimanfazal/opencv-image-processing.git
+
+[submodule "rustgis"]
+	path = originals/rustgis
+	url = https://github.com/opengeos/RustGIS.git
+
+[submodule "cpuraster"]
+	path = originals/cpuraster
+	url = https://github.com/maxbrundev/Rasterizer.git
+
+[submodule "postgis"]
+	path = originals/postgis
+	url = https://github.com/postgis/postgis.git
+
+[submodule "proj"]
+	path = originals/proj
+	url = https://github.com/OSGeo/PROJ.git
+
+[submodule "openfreemap"]
+	path = originals/openfreemap
+	url = https://github.com/hyperknot/openfreemap.git
+
+[submodule "planetiler"]
+	path = originals/planetiler
+	url = https://github.com/onthegomap/planetiler.git
+
+[submodule "pmtiles"]
+	path = originals/pmtiles
+	url = https://github.com/protomaps/PMTiles.git
+
+[submodule "martin"]
+	path = originals/martin
+	url = https://github.com/maplibre/martin.git
+
+[submodule "titiler"]
+	path = originals/titiler
+	url = https://github.com/developmentseed/titiler.git
+
+[submodule "odm"]
+	path = originals/odm
+	url = https://github.com/OpenDroneMap/ODM.git
+
+[submodule "opensfm"]
+	path = originals/opensfm
+	url = https://github.com/mapillary/OpenSfM.git
+
+[submodule "colmap"]
+	path = originals/colmap
+	url = https://github.com/colmap/colmap.git
+
+[submodule "potree"]
+	path = originals/potree
+	url = https://github.com/potree/potree.git
+
+[submodule "pdal"]
+	path = originals/pdal
+	url = https://github.com/PDAL/PDAL.git
+
+[submodule "nerf"]
+	path = originals/nerf
+	url = https://github.com/nerfstudio-project/nerfstudio.git
+
+[submodule "openlayers"]
+	path = originals/openlayers
+	url = https://github.com/openlayers/openlayers.git
+
+[submodule "deckgl"]
+	path = originals/deckgl
+	url = https://github.com/visgl/deck.gl.git
+
+[submodule "valhalla"]
+	path = originals/valhalla
+	url = https://github.com/valhalla/valhalla.git
+
+[submodule "nominatim"]
+	path = originals/nominatim
+	url = https://github.com/osm-search/Nominatim.git
+
+[submodule "samgeo"]
+	path = originals/samgeo
+	url = https://github.com/opengeos/segment-geospatial.git
+
+[submodule "duckdb"]
+	path = originals/duckdb
+	url = https://github.com/duckdb/duckdb-spatial.git
