@@ -4,8 +4,8 @@ Public research and integration catalog for geographic visualization, GIS, raste
 
 ## Scope
 - All 27 distinct user-supplied resources, including two research papers (duplicates retained as provenance in the registry).
-- 21 additional candidates from the prior architecture review.
-- 48 total distinct catalog entries. Upstream links are canonical where known; unverified entries are explicitly flagged.
+- 21 additional candidates from the prior architecture review, and 4 added 2026-12-23 for site layout research.
+- 52 total distinct catalog entries. Upstream links are canonical where known; unverified entries are explicitly flagged.
 - No third-party source, weights, imagery, customer drawings, credentials or proprietary architecture copied into this public repository.
 
 ## Navigation
@@ -30,4 +30,4 @@ Checkout is opt-in, outside tracked source; review license and security before r
 
 ## Original upstream source links
 
-See [Original repositories and pinned revisions](catalog/ORIGINAL_REPOSITORIES.md) for all 48 original links, including 43 Git submodules under `originals/`. These references are not license approvals or executed code. Initialize individual modules only after reviewing terms and security. No recursive checkout is required for documentation.
+See [Original repositories and pinned revisions](catalog/ORIGINAL_REPOSITORIES.md) for all 52 original links, including 43 Git submodules under `originals/`. These references are not license approvals or executed code. Initialize individual modules only after reviewing terms and security. No recursive checkout is required for documentation.

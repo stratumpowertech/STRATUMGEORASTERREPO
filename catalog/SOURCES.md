@@ -1,6 +1,6 @@
 # Master source catalog
 
-48 distinct entries: 27 user-supplied (including two papers), 21 additional recommendations. MapLibre, OptimizeRasters and topo_map_processor were repeated and deduplicated. Priorities are proposed. No entry is approved for production; licenses and versions require review.
+52 distinct entries: 27 user-supplied (including two papers), 25 additional recommendations. MapLibre, OptimizeRasters and topo_map_processor were repeated and deduplicated. Priorities are proposed. No entry is approved for production; licenses and versions require review.
 
 ## user-supplied
 
@@ -59,3 +59,7 @@
 | NOMINATIM — [Nominatim](https://github.com/osm-search/Nominatim) | routing | P2 | Geocoding and reverse geocoding | Self-host or approved provider; respect public usage policy |
 | SAMGEO — [SAMGeo](https://github.com/opengeos/segment-geospatial) | vision | P2 | AI-assisted geospatial segmentation | Candidate features only; domain-specific validation and weight-license review |
 | DUCKDB — [DuckDB Spatial](https://github.com/duckdb/duckdb-spatial) | storage | P1 | Embedded analytical spatial queries | Batch GeoParquet analysis and lightweight local experiments |
+| HIGHS — [HiGHS](https://github.com/ERGO-Code/HiGHS) | optimization | P1 | Linear and mixed-integer optimization solver | Assign loads to equipment within ratings; benchmark on real site sizes before adoption |
+| HIGHSJS — [highs-js](https://github.com/lovasoa/highs-js) | optimization | P1 | HiGHS compiled to WebAssembly for browser and Node | Run small site-layout models in the browser; check bundle size and solver version |
+| ORTOOLS — [OR-Tools](https://github.com/google/or-tools) | optimization | P2 | Optimization suite including the CP-SAT constraint solver | Server-side candidate for full layout optimization; needs a Python or C++ host |
+| SUMO — [Eclipse SUMO](https://github.com/eclipse-sumo/sumo) | simulation | P2 | Microscopic traffic simulation | Reference to check yard circulation and queue results; confirm parking and charging support |

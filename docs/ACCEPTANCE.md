@@ -2,7 +2,7 @@
 
 | Test | Method | Expected evidence |
 |---|---|---|
-| Registry completeness | Run validator | 48 entries, 27 supplied, 21 recommended, 2 papers, 3 known duplicates |
+| Registry completeness | Run validator | 52 entries, 27 supplied, 25 recommended, 2 papers, 3 known duplicates |
 | Upstream integrity | Resolve exact approved SHA | License evidence, SHA, date and SBOM |
 | Raster roundtrip | Synthetic GeoTIFF with nodata, CRS and known transform | Pixel and metadata comparison; no silent changes |
 | Georeferencing | Known control points and holdout | RMSE, maximum residual, units and independent validation |

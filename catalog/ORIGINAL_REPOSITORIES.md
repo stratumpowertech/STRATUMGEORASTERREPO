@@ -1,6 +1,6 @@
 # Original upstream repositories and resources
 
-All 48 catalog entries are listed here, with original upstream links. 43 Git repositories are pinned at commits resolved from GitHub on 2026-12-08; these are reference snapshots, not approved release versions. Two papers and three web/organization resources are linked directly. No license approval is implied. Review terms and security before downloading or executing source.
+All 52 catalog entries are listed here, with original upstream links. 43 Git repositories are pinned as submodules at commits resolved from GitHub on 2026-12-08, and four more are linked at commits resolved on 2026-12-23; these are reference snapshots, not approved release versions. Two papers and three web/organization resources are linked directly. No license approval is implied. Review terms and security before downloading or executing source.
 
 ## Original user submissions
 
@@ -59,6 +59,17 @@ All 48 catalog entries are listed here, with original upstream links. 43 Git rep
 | Nominatim | [Original](https://github.com/osm-search/Nominatim) | [ae97141e7e43](https://github.com/osm-search/Nominatim/commit/ae97141e7e438aecd369be765be81126b520ec7d) · `originals/nominatim` |
 | SAMGeo | [Original](https://github.com/opengeos/segment-geospatial) | [b7dd38f55b30](https://github.com/opengeos/segment-geospatial/commit/b7dd38f55b301fb73dfc57af7072ffa5c763581c) · `originals/samgeo` |
 | DuckDB Spatial | [Original](https://github.com/duckdb/duckdb-spatial) | [6a4dac1c154d](https://github.com/duckdb/duckdb-spatial/commit/6a4dac1c154d71e0e6f02f3ac687baf87e808e79) · `originals/duckdb` |
+
+## Added 2026-12-23: site layout research
+
+Linked at a pinned revision, not added as submodules.
+
+| Source | Original upstream URL | Pinned revision |
+|---|---|---|
+| HiGHS | [Original](https://github.com/ERGO-Code/HiGHS) | [ae2dc9ee986a](https://github.com/ERGO-Code/HiGHS/commit/ae2dc9ee986af5687dc9c0bf2759f3d5e8b558da) |
+| highs-js | [Original](https://github.com/lovasoa/highs-js) | [faf4c1d4d191](https://github.com/lovasoa/highs-js/commit/faf4c1d4d19187d4ea11c88d61d10c34720333a2) |
+| OR-Tools | [Original](https://github.com/google/or-tools) | [2c61db315f4f](https://github.com/google/or-tools/commit/2c61db315f4f5ad2ac2aed73abc1daabedfdedaf) |
+| Eclipse SUMO | [Original](https://github.com/eclipse-sumo/sumo) | [ea688533f965](https://github.com/eclipse-sumo/sumo/commit/ea688533f965544d88ae1edb9a5b3209ec4a1a98) |
 
 ## Access source locally
 
